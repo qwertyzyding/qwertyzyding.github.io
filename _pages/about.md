@@ -22,8 +22,8 @@ I am also quite interested in algorithms and programming, and I used to take par
 
 # Publications
 
-**Improved Permutable Pseudorandom Permutations: Polynomial Security Loss and Better Decomposability**
-Yiding Zhang
+**Improved Permutable Pseudorandom Permutations: Polynomial Security Loss and Better Decomposability**    
+Yiding Zhang    
 [ePrint](https://eprint.iacr.org/2026/3445)
 
 **How to Encrypt with Random Reversible Circuits: Functional, Homomorphic and CCA-Secure**    
